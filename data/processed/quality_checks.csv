@@ -1,0 +1,31 @@
+﻿check,scope,value,interpretation
+f0: missing,sample,0,must be 0
+f1: missing,sample,0,must be 0
+f2: missing,sample,0,must be 0
+f3: missing,sample,0,must be 0
+f4: missing,sample,0,must be 0
+f5: missing,sample,0,must be 0
+f6: missing,sample,0,must be 0
+f7: missing,sample,0,must be 0
+f8: missing,sample,0,must be 0
+f9: missing,sample,0,must be 0
+f10: missing,sample,0,must be 0
+f11: missing,sample,0,must be 0
+treatment: missing,sample,0,must be 0
+conversion: missing,sample,0,must be 0
+visit: missing,sample,0,must be 0
+exposure: missing,sample,0,must be 0
+treatment: non-binary,sample,0,must be 0
+conversion: non-binary,sample,0,must be 0
+visit: non-binary,sample,0,must be 0
+exposure: non-binary,sample,0,must be 0
+source row count,full source,13979592,verified against pinned version
+source missing cells,full source,0,must be 0
+source invalid binary cells,full source,0,must be 0
+source nonfinite feature cells,full source,0,must be 0
+source conversion without visit,full source,0,diagnostic; not silently removed
+sample rows,sample,2000000,fixed simple random sample
+identical feature rows after first,sample,43668,not evidence of duplicate users; all retained
+identical complete rows after first,sample,32537,no user ID; all retained
+conversion without visit,sample,0,diagnostic; not silently removed
+control with exposure,sample,0,diagnostic; not used to redefine groups

@@ -1,0 +1,5 @@
+﻿feature,metric,q_statistic,df,p_heterogeneity,method,p_holm_heterogeneity
+f0,conversion,89.66025270308525,2,3.392528482231256e-20,inverse-variance risk-difference Q; asymptotic,1.0177585446693769e-19
+f0,visit,538.5731581973517,2,1.1228575069342797e-117,inverse-variance risk-difference Q; asymptotic,4.491430027737119e-117
+f1,conversion,,0,,inverse-variance risk-difference Q; asymptotic,
+f1,visit,,0,,inverse-variance risk-difference Q; asymptotic,

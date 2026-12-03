@@ -1,0 +1,10 @@
+.venv/
+data/raw/
+data/interim/
+__pycache__/
+.ipynb_checkpoints/
+.env*
+*.part
+tmp/
+output/playwright/
+.playwright-cli/
